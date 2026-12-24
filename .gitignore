@@ -1,0 +1,22 @@
+# Secrets: commit .env.example instead
+.env
+.env.*
+!.env.example
+
+# Frontend
+node_modules/
+dist/
+coverage/
+
+# Backend
+target/
+*.class
+
+# Archives and logs
+*.zip
+*.log
+
+# Editors and operating systems
+.idea/
+*.iml
+.DS_Store
